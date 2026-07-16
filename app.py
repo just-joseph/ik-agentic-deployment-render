@@ -8,7 +8,11 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
 # from langchain.agents import AgentExecutor, create_tool_calling_agent
-from langchain.agents.agent import AgentExecutor
+
+# from langchain.agents.agent import AgentExecutor
+# from langchain.agents import create_tool_calling_agent
+
+from langchain_classic.agents import AgentExecutor
 from langchain.agents import create_tool_calling_agent
 
 from langchain_community.tools.tavily_search import TavilySearchResults
