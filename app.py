@@ -19,7 +19,10 @@ from langchain_classic.agents import AgentExecutor, create_tool_calling_agent
 
 from langchain_community.tools.tavily_search import TavilySearchResults
 from langchain_core.tools import tool
-from langchain_community.tools.retriever import create_retriever_tool
+
+# from langchain_community.tools.retriever import create_retriever_tool
+from langchain_core.tools.retriever import create_retriever_tool
+
 from langchain_community.chat_message_histories import ChatMessageHistory
 from langchain_core.runnables.history import RunnableWithMessageHistory
 
