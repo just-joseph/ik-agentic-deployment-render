@@ -1,0 +1,15 @@
+langchain
+langchain-classic
+langchainhub
+langchain-community
+gradio
+gradio_client
+tavily-python
+faiss-cpu
+beautifulsoup4
+pandas
+numpy
+langchain-core
+langchain-openai
+langchain-text-splitters
+spaces
