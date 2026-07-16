@@ -6,7 +6,11 @@ from langchain_openai import OpenAIEmbeddings
 from langchain_community.vectorstores import FAISS
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
-from langchain.agents import AgentExecutor, create_tool_calling_agent
+
+# from langchain.agents import AgentExecutor, create_tool_calling_agent
+from langchain.agents.agent import AgentExecutor
+from langchain.agents import create_tool_calling_agent
+
 from langchain_community.tools.tavily_search import TavilySearchResults
 from langchain_core.tools import tool
 from langchain_community.tools.retriever import create_retriever_tool
